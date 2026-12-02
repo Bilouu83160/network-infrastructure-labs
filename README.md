@@ -1,52 +1,52 @@
-# Infrastructure réseau d'entreprise
+# Enterprise Network Infrastructure V2
 
-## Présentation
+## Project Overview
 
-Projet personnel réalisé dans le cadre de mon autoformation en systèmes et réseaux informatiques, en préparation du titre professionnel Technicien Supérieur Systèmes et Réseaux (TSSR).
+Design and configuration of a simulated enterprise network
+using Cisco Packet Tracer.
 
-L'objectif est de concevoir et de configurer une infrastructure composée de deux réseaux locaux interconnectés, permettant la communication entre l'ensemble des équipements.
+## Network Architecture
 
-## Infrastructure
+- Cisco Catalyst 2960 access switches
+- Cisco Catalyst 3650 multilayer switch
+- Multiple VLANs for department segmentation
+- Centralized DHCP server
+- Workstations and network printers
 
-- 6 postes clients
-- 2 commutateurs Cisco Catalyst 2960
-- 1 routeur
-- 2 serveurs
+## Implemented Features
 
-## Fonctionnalités
+- IPv4 addressing and subnetting
+- VLAN configuration
+- Access and trunk ports (802.1Q)
+- Inter-VLAN routing using SVI
+- Layer 3 switching
+- Centralized DHCP
+- DHCP Relay (IP Helper Address)
+- Static IP addressing for printers
+- Network connectivity testing
 
-- Adressage IPv4
-- Attribution automatique des paramètres réseau via DHCP
-- Résolution des noms de domaine via DNS
-- Hébergement d'une page web via HTTP
-- Configuration des passerelles par défaut
-- Routage entre deux réseaux locaux
-- Tests de connectivité via ICMP (ping)
-
-## Diagnostic et résolution d'incidents
-
-Identification et correction de problèmes liés à la distribution des passerelles par DHCP et à la configuration des enregistrements DNS.
-
-## Outils utilisés
+## Technologies and Tools
 
 - Cisco Packet Tracer
-- GitHub
+- Cisco IOS
+- TCP/IP
+- DHCP
+- IEEE 802.1Q
 
-## Résultats
+## Future Improvements
 
-- Communication entre les équipements des deux réseaux.
-- Attribution automatique des adresses IP.
-- Résolution des noms de domaine.
-- Accès au service web.
+- DNS server configuration
+- Access Control Lists (ACLs)
+- Network redundancy
+- Spanning Tree Protocol (STP)
+- Network security
 
-## Perspectives d'amélioration
+## Learning Objectives
 
-- Centralisation du service DHCP
-- Configuration des VLAN
-- Administration des équipements via CLI
-- Sécurisation des accès distants via SSH
-- Intégration de points d'accès Wi-Fi
+This project is part of my preparation for the Cisco CCNA
+certification and my career transition into IT infrastructure
+and network administration.
 
-## Contexte
+## Author
 
-Projet réalisé en novembre 2026 dans le cadre de ma reconversion professionnelle vers les métiers des systèmes et réseaux.
+Bilel Boujerhda

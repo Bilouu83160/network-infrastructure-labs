@@ -51,7 +51,7 @@ distribution centralisée des adresses IP.
 
 ### Topologie réseau
 
-![Topologie réseau V2](network-infrastructure-lab-v2.png)
+![Topologie réseau V2](network-infrastructure-labs-v2.png)
 
 ### Équipements utilisés
 
